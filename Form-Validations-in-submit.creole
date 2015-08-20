@@ -12,11 +12,9 @@ function validateForm() {
 </script>
 </head>
 <body>
-
-<form name="myForm" action="demo_form.asp"
-onsubmit="return validateForm()" method="post">
-Name: <input type="text" name="fname">
-<input type="submit" value="Submit">
+<form name="myForm" action="testing.php" onsubmit="return validateForm()" method="post">
+   Name: <input type="text" name="fname">
+    <input type="submit" value="Submit">
 </form>
 
 </body>
